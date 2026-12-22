@@ -1,5 +1,7 @@
-hey! i'm daniel, a cs student at queen's university.
-
+cs student at queen's university.
 currently building content automation tools.
 
-view my work at [danielcheah.dev](https://danielcheah.dev) or find me on [linkedin](https://www.linkedin.com/in/daniel-cheah).
+looking for summer 2027 internships
+
+learn more about me here:
+[danielcheah.dev](https://danielcheah.dev) or find me on [linkedin](https://www.linkedin.com/in/daniel-cheah).
